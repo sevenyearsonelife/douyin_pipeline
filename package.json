@@ -1,0 +1,22 @@
+{
+  "name": "douyin-pipeline-skill",
+  "version": "1.0.0",
+  "description": "A self-contained Claude Code skill for exporting Douyin account videos and transcribing each one into Markdown.",
+  "main": "scripts/douyin-pipeline.js",
+  "scripts": {
+    "pipeline": "node scripts/douyin-pipeline.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check scripts/douyin-pipeline.js",
+    "install-browser": "npx playwright install chromium"
+  },
+  "keywords": [
+    "douyin",
+    "pipeline",
+    "transcription",
+    "playwright"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
